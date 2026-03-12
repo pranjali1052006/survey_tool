@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Admin Panel</h2>
+    <nav>
+      <a class="active" href="#">Dashboard</a>
+      <a href="view-feedback.html">View Feedback</a>
+      <a href="students.html">Students</a>
+      <a href="#">Subjects</a>
+      <a href="#">Settings</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    
+    <!-- Header -->
+    <header class="header">
+      <h1>Dashboard</h1>
+      <div class="admin-info">
+        <div class="avatar">A</div>
+        <span>Admin</span>
+      </div>
+    </header>
+
+    <!-- Stats Cards -->
+    <section class="cards">
+      <div class="card">
+        <h3>Total Students</h3>
+        <p>520</p>
+      </div>
+      <div class="card">
+        <h3>Total Feedbacks</h3>
+        <p>1240</p>
+      </div>
+      <div class="card">
+        <h3>Subjects</h3>
+        <p>5</p>
+      </div>
+      <div class="card">
+        <h3>Pending Reviews</h3>
+        <p>18</p>
+      </div>
+    </section>
+
+    <!-- Recent Feedback -->
+    <section class="section">
+      <h2>Recent Feedback</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Subject</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pranjali Khade</td>
+            <td>DBMS</td>
+            <td><span class="status new">New</span></td>
+          </tr>
+          <tr>
+            <td>Amit Patil</td>
+            <td>CN</td>
+            <td><span class="status pending">Pending</span></td>
+          </tr>
+          <tr>
+            <td>Sneha Joshi</td>
+            <td>OS</td>
+            <td><span class="status new">New</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

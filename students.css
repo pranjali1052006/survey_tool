@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f4f6fb;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #2b3a67, #1e2a4a);
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  color: #ddd;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* HEADER */
+.page-header h1 {
+  color: #333;
+}
+
+.page-header p {
+  color: #666;
+  margin-top: 5px;
+}
+
+/* ACTION BAR */
+.action-bar {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+}
+
+.action-bar input,
+.action-bar select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 220px;
+}
+
+.action-bar button {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(135deg, #4facfe, #6f42c1);
+  color: white;
+  cursor: pointer;
+}
+
+/* TABLE */
+.table-container {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+}
+
+th {
+  background: #f0f3ff;
+  color: #2b3a67;
+}
+
+tr:not(:last-child) {
+  border-bottom: 1px solid #eee;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.status.active {
+  background: #4caf50;
+}
+
+.status.blocked {
+  background: #f44336;
+}
+
+/* BUTTONS */
+.view-btn {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.block-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.unblock-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-add-student{
+  display:inline-block;
+  padding:12px 22px;
+  background:linear-gradient(135deg,#4facfe,#6f42c1);
+  color:white;
+  text-decoration:none;
+  border-radius:25px;
+  font-weight:600;
+}

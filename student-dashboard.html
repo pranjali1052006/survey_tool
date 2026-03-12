@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard | SCFS</title>
+  <link rel="stylesheet" href="student-dashboard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="dashboard-header">
+  <div class="header-left">
+    🎓 Smart College Feedback System
+  </div>
+  <div class="header-right">
+    <a href="index.html" class="logout-btn" onclick="return confirmLogout()">Logout</a>
+  </div>
+</header>
+
+<!-- DASHBOARD LAYOUT -->
+<div class="dashboard-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard-sidebar">
+    <h3>Student Panel</h3>
+    <a href="#" class="active">📊 Dashboard</a>
+    <a href="student-feedback.html">📝 Give Feedback</a>
+    <a href="my-submission.html">📂 My Submissions</a>
+    <a href="student-profile.html">👤 Profile</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-content">
+
+    <h1>Welcome, Student 👋</h1>
+    <p class="subtitle">
+      Your feedback helps us build a better academic experience.
+    </p>
+
+    <!-- STUDENT INFO -->
+    <div class="student-info-card">
+      <h3>👤 Student Information</h3>
+      <p><strong>Name:</strong> John Doe</p>
+      <p><strong>Roll No:</strong> CE2023-045</p>
+      <p><strong>Department:</strong> Computer Engineering</p>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-cards">
+      <div class="stat-card">
+        <h2>5</h2>
+        <p>Subjects Available</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>2</h2>
+        <p>Feedback Submitted</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>3</h2>
+        <p>Pending Feedbacks</p>
+      </div>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="progress-card">
+      <h3>📊 Feedback Completion</h3>
+      <div class="progress-bar">
+        <div class="progress-fill">40%</div>
+      </div>
+    </div>
+
+    <!-- INFO -->
+    <div class="info-box">
+      <h3>Why your feedback matters</h3>
+      <p>
+        Your responses help improve teaching quality, lab facilities,
+        and the overall learning environment.
+      </p>
+    </div>
+
+    <!-- RECENT ACTIVITY -->
+    <div class="activity-card">
+      <h3>🕒 Recent Activity</h3>
+      <ul>
+        <li>✔ Feedback submitted for DBMS</li>
+        <li>✔ Feedback submitted for Data Structures</li>
+        <li>⏳ Pending feedback for Operating Systems</li>
+      </ul>
+    </div>
+
+  </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  © 2026 Smart College Feedback System
+</footer>
+
+<script src="student-dashboard.js"></script>
+</body>
+</html>

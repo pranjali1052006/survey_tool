@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty Feedback | SCFS</title>
+  <link rel="stylesheet" href="student-feedback.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="dashboard-header">
+  <div class="header-left">
+    🎓 Smart College Feedback System
+  </div>
+  <div class="header-right">
+    <a href="student-dashboard.html" class="back-btn">⬅ Dashboard</a>
+  </div>
+</header>
+
+<!-- FEEDBACK FORM -->
+<div class="feedback-container">
+  <div class="feedback-card">
+
+    <h2>📋 Student Feedback Form</h2>
+    <p class="subtitle">
+      Your feedback is anonymous and helps improve teaching quality.
+    </p>
+
+    <form onsubmit="return submitFeedback()">
+
+      <!-- SUBJECT -->
+      <div class="form-group">
+        <label>Subject</label>
+        <select required>
+          <option value="">Select Subject</option>
+          <option>Data Structures</option>
+          <option>DBMS</option>
+          <option>Operating Systems</option>
+          <option>Computer Networks</option>
+          <option>Software Engineering</option>
+        </select>
+      </div>
+
+      <!-- FACULTY -->
+      <div class="form-group">
+        <label>Faculty Name</label>
+        <input type="text" placeholder="Enter faculty name" required>
+      </div>
+
+      <!-- QUESTIONS -->
+      <div class="question-block">
+        <p>1. How well does the faculty explain concepts?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" required> Excellent</label>
+          <label><input type="radio" name="q1"> Very Good</label>
+          <label><input type="radio" name="q1"> Good</label>
+          <label><input type="radio" name="q1"> Fair</label>
+          <label><input type="radio" name="q1"> Poor</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <p>2. Is the faculty well prepared for lectures?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" required> Excellent</label>
+          <label><input type="radio" name="q2"> Very Good</label>
+          <label><input type="radio" name="q2"> Good</label>
+          <label><input type="radio" name="q2"> Fair</label>
+          <label><input type="radio" name="q2"> Poor</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <p>3. How effectively does the faculty clear doubts?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" required> Excellent</label>
+          <label><input type="radio" name="q3"> Very Good</label>
+          <label><input type="radio" name="q3"> Good</label>
+          <label><input type="radio" name="q3"> Fair</label>
+          <label><input type="radio" name="q3"> Poor</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <p>4. Is the faculty punctual and regular?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" required> Excellent</label>
+          <label><input type="radio" name="q4"> Very Good</label>
+          <label><input type="radio" name="q4"> Good</label>
+          <label><input type="radio" name="q4"> Fair</label>
+          <label><input type="radio" name="q4"> Poor</label>
+        </div>
+      </div>
+
+      <div class="question-block">
+        <p>5. Overall teaching effectiveness of the faculty</p>
+        <div class="options">
+          <label><input type="radio" name="q5" required> Excellent</label>
+          <label><input type="radio" name="q5"> Very Good</label>
+          <label><input type="radio" name="q5"> Good</label>
+          <label><input type="radio" name="q5"> Fair</label>
+          <label><input type="radio" name="q5"> Poor</label>
+        </div>
+      </div>
+
+      <!-- COMMENTS -->
+      <div class="form-group">
+        <label>Additional Comments</label>
+        <textarea rows="3" placeholder="Write your suggestions or comments..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Feedback</button>
+
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  © 2026 Smart College Feedback System
+</footer>
+
+<script src="student-feedback.js"></script>
+</body>
+</html>

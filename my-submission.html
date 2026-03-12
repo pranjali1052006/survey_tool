@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Submissions | SCFS</title>
+  <link rel="stylesheet" href="my-submission.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="dashboard-header">
+  <div class="header-left">
+    🎓 Smart College Feedback System
+  </div>
+  <div class="header-right">
+    <a href="student-dashboard.html" class="back-btn">← Back</a>
+  </div>
+</header>
+
+<!-- LAYOUT -->
+<div class="dashboard-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard-sidebar">
+    <h3>Student Panel</h3>
+    <a href="student-dashboard.html">📊 Dashboard</a>
+    <a href="student-feedback.html">📝 Give Feedback</a>
+    <a href="my-submission.html">📂 My Submissions</a>
+    <a href="student-profile.html">👤 Profile</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-content">
+
+    <h1>My Submissions 📄</h1>
+    <p class="subtitle">
+      Track the feedback you have submitted for different subjects
+    </p>
+
+    <!-- SUBMISSIONS GRID -->
+    <div class="submission-grid">
+
+      <!-- Submission 1 -->
+      <div class="submission-card">
+        <div class="card-header">
+          <h3>Database Management Systems</h3>
+          <span class="status reviewed">Reviewed</span>
+        </div>
+        <p><strong>Faculty:</strong> Prof. R. Sharma</p>
+        <p><strong>Date:</strong> 10 Feb 2026</p>
+        <p><strong>Rating:</strong> ⭐⭐⭐⭐☆</p>
+        <div class="card-footer">
+          <button
+            class="view-btn"
+            onclick="location.href='feedback-details.html?feedbackId=101'">
+            View Feedback
+          </button>
+        </div>
+      </div>
+
+      <!-- Submission 2 -->
+      <div class="submission-card">
+        <div class="card-header">
+          <h3>Operating Systems</h3>
+          <span class="status reviewed">Reviewed</span>
+        </div>
+        <p><strong>Faculty:</strong> Prof. A. Kulkarni</p>
+        <p><strong>Date:</strong> 12 Feb 2026</p>
+        <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐</p>
+        <div class="card-footer">
+          <button
+            class="view-btn"
+            onclick="location.href='feedback-details.html?feedbackId=102'">
+            View Feedback
+          </button>
+        </div>
+      </div>
+
+      <!-- Submission 3 -->
+      <div class="submission-card">
+        <div class="card-header">
+          <h3>Computer Networks</h3>
+          <span class="status submitted">Submitted</span>
+        </div>
+        <p><strong>Faculty:</strong> Prof. S. Patil</p>
+        <p><strong>Date:</strong> 14 Feb 2026</p>
+        <p><strong>Rating:</strong> ⭐⭐⭐⭐☆</p>
+        <div class="card-footer">
+          <button
+            class="view-btn"
+            onclick="location.href='feedback-details.html?feedbackId=103'">
+            View Feedback
+          </button>
+        </div>
+      </div>
+
+      <!-- Submission 4 -->
+      <div class="submission-card">
+        <div class="card-header">
+          <h3>Software Engineering</h3>
+          <span class="status submitted">Submitted</span>
+        </div>
+        <p><strong>Faculty:</strong> Prof. M. Joshi</p>
+        <p><strong>Date:</strong> 16 Feb 2026</p>
+        <p><strong>Rating:</strong> ⭐⭐⭐⭐☆</p>
+        <div class="card-footer">
+          <button
+            class="view-btn"
+            onclick="location.href='feedback-details.html?feedbackId=104'">
+            View Feedback
+          </button>
+        </div>
+      </div>
+
+      <!-- Submission 5 -->
+      <div class="submission-card">
+        <div class="card-header">
+          <h3>Artificial Intelligence</h3>
+          <span class="status pending">Pending</span>
+        </div>
+        <p><strong>Faculty:</strong> Prof. P. Deshmukh</p>
+        <p><strong>Date:</strong> 18 Feb 2026</p>
+        <p><strong>Rating:</strong> ⭐⭐⭐☆☆</p>
+        <div class="card-footer">
+          <button class="view-btn disabled" disabled>
+            Awaiting Review
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  © 2026 Smart College Feedback System
+</footer>
+
+</body>
+</html>

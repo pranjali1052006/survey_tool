@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subjects | Admin Panel</title>
+  <link rel="stylesheet" href="subjects.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="dashboard-header">
+  <h2>📚 Subjects Management</h2>
+  <a href="admin-dashboard.html" class="back-btn">← Back</a>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="subjects-container">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <h3>All Subjects</h3>
+    <button class="add-btn" onclick="addSubject()">➕ Add Subject</button>
+  </div>
+
+  <!-- SUBJECTS GRID -->
+  <div class="subjects-grid">
+
+    <div class="subject-card">
+      <h4>Database Management Systems</h4>
+      <p><strong>Code:</strong> DBMS</p>
+      <p><strong>Department:</strong> Computer Engineering</p>
+      <div class="card-actions">
+        <button class="edit">Edit</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <div class="subject-card">
+      <h4>Operating Systems</h4>
+      <p><strong>Code:</strong> OS</p>
+      <p><strong>Department:</strong> Computer Engineering</p>
+      <div class="card-actions">
+        <button class="edit">Edit</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <div class="subject-card">
+      <h4>Computer Networks</h4>
+      <p><strong>Code:</strong> CN</p>
+      <p><strong>Department:</strong> IT</p>
+      <div class="card-actions">
+        <button class="edit">Edit</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <div class="subject-card">
+      <h4>Artificial Intelligence</h4>
+      <p><strong>Code:</strong> AI</p>
+      <p><strong>Department:</strong> AI & ML</p>
+      <div class="card-actions">
+       <button onclick="editSubject(1)">Edit</button>
+
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<footer class="main-footer">
+  © 2026 Smart College Feedback System
+</footer>
+
+<script src="subjects.js"></script>
+</body>
+</html>

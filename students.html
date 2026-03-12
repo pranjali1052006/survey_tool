@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Students | Admin Panel</title>
+  <link rel="stylesheet" href="students.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h2>Admin Panel</h2>
+  <nav>
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="view-feedback.html">View Feedback</a>
+    <a href="#" class="active">Students</a>
+    <a href="#">Subjects</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <h1>Registered Students</h1>
+    <p>Manage and monitor student activity</p>
+  </header>
+
+  <!-- ACTION BAR -->
+  <section class="action-bar">
+    <input type="text" placeholder="Search by name or roll no..." id="searchInput">
+    <select>
+      <option>All Departments</option>
+      <option>Computer Engineering</option>
+      <option>IT</option>
+      <option>AI & ML</option>
+      <option>Data Science</option>
+    </select>
+    <a href="add-student.html" class="btn-add-student">Add Student</a>
+
+  </section>
+
+  <!-- STUDENT TABLE -->
+  <section class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Roll No</th>
+          <th>Department</th>
+          <th>Year</th>
+          <th>Feedbacks</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Pranjali Khade</td>
+          <td>CS2026</td>
+          <td>Computer Science</td>
+          <td>3rd</td>
+          <td>3</td>
+          <td><span class="status active">Active</span></td>
+          <td>
+            <button class="view-btn">View</button>
+            <button class="block-btn">Block</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Amit Patil</td>
+          <td>IT2025</td>
+          <td>Information Technology</td>
+          <td>4th</td>
+          <td>5</td>
+          <td><span class="status active">Active</span></td>
+          <td>
+            <button class="view-btn">View</button>
+            <button class="block-btn">Block</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Sneha Kulkarni</td>
+          <td>AI2026</td>
+          <td>AI & ML</td>
+          <td>3rd</td>
+          <td>1</td>
+          <td><span class="status blocked">Blocked</span></td>
+          <td>
+            <button class="view-btn">View</button>
+            <button class="unblock-btn">Unblock</button>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<script src="students.js"></script>
+</body>
+</html>

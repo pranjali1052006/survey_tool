@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+/* HEADER */
+.dashboard-header {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  color: white;
+  text-decoration: none;
+  background: #4facfe;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* LAYOUT */
+.dashboard-layout {
+  display: flex;
+  min-height: calc(100vh - 110px);
+}
+
+/* SIDEBAR */
+.dashboard-sidebar {
+  width: 230px;
+  background: #ffffff;
+  padding: 25px 20px;
+  border-right: 1px solid #ddd;
+}
+
+.dashboard-sidebar h3 {
+  margin-bottom: 20px;
+}
+
+.dashboard-sidebar a {
+  display: block;
+  padding: 12px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: #333;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.dashboard-sidebar a.active,
+.dashboard-sidebar a:hover {
+  background: #4facfe;
+  color: white;
+}
+
+/* CONTENT */
+.dashboard-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.dashboard-content h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.submission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.submission-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.submission-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-header h3 {
+  font-size: 15px;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.submitted {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.reviewed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.pending {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+/* CARD FOOTER */
+.card-footer {
+  margin-top: 15px;
+}
+
+.view-btn {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-btn.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* FOOTER */
+.main-footer {
+  background: #1f1c2c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}

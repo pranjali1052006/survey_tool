@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Student & Feedback</title>
+  <link rel="stylesheet" href="edit-student-feedback.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h2>✏️ Edit Student & Feedback</h2>
+  <a href="subjects.html" class="back-btn">← Back</a>
+</header>
+
+<div class="page-container">
+
+  <!-- STUDENT DETAILS -->
+  <div class="card">
+    <h3>👤 Student Information</h3>
+
+    <label>Name</label>
+    <input type="text" value="Pranjali Khade">
+
+    <label>Roll Number</label>
+    <input type="text" value="CS2026">
+
+    <label>Department</label>
+    <select>
+      <option>Computer Engineering</option>
+      <option>IT</option>
+      <option>AI & ML</option>
+    </select>
+
+    <button class="save-btn">Save Student Details</button>
+  </div>
+
+  <!-- FEEDBACK FORM -->
+  <div class="card">
+    <h3>📝 Feedback Form</h3>
+
+    <label>Subject</label>
+    <input type="text" value="Database Management Systems">
+
+    <label>Faculty Name</label>
+    <input type="text" value="Dr. A. Sharma">
+
+    <label>Feedback Questions</label>
+
+    <textarea rows="3">Is the faculty punctual?</textarea>
+    <textarea rows="3">Does the faculty explain concepts clearly?</textarea>
+    <textarea rows="3">Is the syllabus covered properly?</textarea>
+
+    <button class="add-question">➕ Add Question</button>
+
+    <button class="save-btn">Save Feedback Form</button>
+  </div>
+
+</div>
+
+<script src="edit-subjects-feedback.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Profile | SCFS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #333;
+    }
+
+    /* HEADER */
+    .dashboard-header {
+      background: linear-gradient(135deg, #1f1c2c, #4b6cb7);
+      color: #fff;
+      padding: 16px 35px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dashboard-header span {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .dashboard-btn {
+      background: #4facfe;
+      padding: 8px 18px;
+      border-radius: 20px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* FORM CARD */
+    .edit-container {
+      display: flex;
+      justify-content: center;
+      padding: 50px 20px;
+    }
+
+    .edit-card {
+      background: #fff;
+      width: 480px;
+      padding: 35px;
+      border-radius: 22px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+
+    .edit-card h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #1f1c2c;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      font-size: 14px;
+      font-weight: 500;
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: #4facfe;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .save-btn {
+      flex: 1;
+      padding: 13px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .cancel-btn {
+      flex: 1;
+      padding: 13px;
+      border: none;
+      border-radius: 30px;
+      background: #dc3545;
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .save-btn:hover,
+    .cancel-btn:hover {
+      opacity: 0.9;
+    }
+
+    /* FOOTER */
+    .main-footer {
+      background: #1f1c2c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="dashboard-header">
+  🎓 <span>Edit Profile</span>
+  <a href="student-profile.html" class="dashboard-btn">← Back</a>
+</header>
+
+<section class="edit-container">
+  <div class="edit-card">
+    <h2>Update Your Details</h2>
+
+    <form onsubmit="saveProfile(event)">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" value="Pranjali Khade" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" value="pranjali@college.edu" required>
+      </div>
+
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="text" value="+91 9876543210" required>
+      </div>
+
+      <div class="form-group">
+        <label>Department</label>
+        <input type="text" value="Computer Science & Engineering">
+      </div>
+
+      <div class="form-group">
+        <label>Year</label>
+        <select>
+          <option>First Year</option>
+          <option>Second Year</option>
+          <option selected>Third Year</option>
+          <option>Final Year</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Semester</label>
+        <select>
+          <option>Semester I</option>
+          <option>Semester II</option>
+          <option>Semester III</option>
+          <option>Semester IV</option>
+          <option selected>Semester VI</option>
+        </select>
+      </div>
+
+      <div class="btn-group">
+        <button type="submit" class="save-btn">💾 Save</button>
+        <button type="button" class="cancel-btn" onclick="goBack()">❌ Cancel</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="main-footer">
+  © 2026 Smart College Feedback System
+</footer>
+
+<script>
+  function saveProfile(event) {
+    event.preventDefault();
+    alert("Profile updated successfully!");
+    window.location.href = "student-profile.html";
+  }
+
+  function goBack() {
+    window.location.href = "student-profile.html";
+  }
+</script>
+
+</body>
+</html>
